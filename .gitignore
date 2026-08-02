@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# 本地生成产物（不进仓库）
+*.png
+*.pdf
+*.pptx
