@@ -59,6 +59,7 @@ python3 <skill_dir>/scripts/nblm_visual.py 材料.md -t slide-deck --style dark-
 3. 语言代码是 `zh_Hans` 不是 `zh`
 4. 登录态过期：重跑 login 命令即可；升级/重装 CLI 必须走 git main（doctor 会查）
 5. 一图一主题效果远好于大而全；批量时串行生成，不要并发
+6. **中文偶发错别字**：出图的大标题/大字偶尔写错字（实测出现过"管理"→"管领"）。交付前必须 Read 成品逐张检查文字；重生成时在 prompt 里把标题原文写死并要求"用字准确无错别字"
 
 ## 给 Claude 的执行建议
 
